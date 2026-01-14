@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# AI Models & data
+*.pth
+*.pkl
+
+# Logs & Output
+training_logs*.txt
+training_output.txt
+test_output.txt
+verify_output.txt
+*.png
+*.txt
+# Temp verification files
+verify_dqn_upgrade.py
+verify_model.pth
+verify_plot.png
+
+# AI Env
+ai_train.py
